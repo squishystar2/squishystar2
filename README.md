@@ -10,7 +10,7 @@
 
 ![Collaboration](https://img.shields.io/badge/looking_to_collaborate_on_projects_to_gain_experience!-FFF2B2?style=for-the-badge)
 
-##⭐CURRENTLY LEARNING
+## ⭐CURRENTLY LEARNING
 
 <img src="https://skillicons.dev/icons?i=python,html,css,javascript,vscode,github" />
 
