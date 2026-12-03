@@ -8,4 +8,7 @@
 
 ![Collaboration](https://img.shields.io/badge/⭐_looking_to_collaborate_on_projects_in_order_to_gain_experience!-FFF2B2?style=for-the-badge)
 
+## ⭐ PROFILE VISITORS
+
+![Visitors](https://komarev.com/ghpvc/?username=squishystar2&color=FFF2B2&style=for-the-badge&label=PROFILE+VIEWS)
 
