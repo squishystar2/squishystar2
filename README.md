@@ -7,4 +7,4 @@
 
 ![Collaboration](https://img.shields.io/badge/⭐_looking_to_collaborate_on_projects_in_order_to_gain_experience!-FFF2B2?style=for-the-badge)
 
-
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=squishystar2&show_icons=true&theme=default)
