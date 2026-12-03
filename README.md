@@ -16,7 +16,7 @@
 
 ## ⭐ CONTRIBUTION GRAPH
 
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=squishystar2&bg_color=fffdf5&color=daa520&line=daa520&point=daa520&hide_border=true)
+![Activity Graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=squishystar2&bg_color=fffdf5&color=daa520&line=daa520&point=daa520&hide_border=true)
 
 ## ⭐ PROFILE VISITORS
 
