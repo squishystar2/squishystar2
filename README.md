@@ -2,6 +2,8 @@
 
 ![My Banner](./banner.png)
 
+![About Me](https://img.shields.io/badge/⭐_A_LITTLE_ABOUT_ME-FFF2B2?style=for-the-badge)
+
 ![Coding](https://img.shields.io/badge/⭐_newbie_looking_to_get_better_at_coding!-FFF2B2?style=for-the-badge)
 
 ![Cyber Security](https://img.shields.io/badge/⭐_currently_on_a_Cyber_Security_course!-FFF2B2?style=for-the-badge)
