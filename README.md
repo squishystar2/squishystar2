@@ -1,4 +1,5 @@
 ## WELCOME TO MY GITHUB PROFILE! 👋
+![My Banner](./banner.png)
 
 ![Coding](https://img.shields.io/badge/⭐_newbie_looking_to_get_better_at_coding!-FFF2B2?style=for-the-badge)
 
