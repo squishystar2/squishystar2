@@ -1,4 +1,4 @@
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Georgia&color=FFF2B2&size=24&center=true&vCenter=true&width=600&lines=welcome+to+my+github+profile!+%E2%AD%90)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Georgia&color=FFF2B2&size=24&center=true&vCenter=true&width=700&lines=WELCOME+TO+MY+GITHUB+PROFILE!+%E2%AD%90;I+HOPE+YOU+ENJOY+YOUR+STAY!+%E2%AD%90;CONTACT+ME+FOR+COLLABS!+%E2%AD%90)](https://git.io/typing-svg)
 
 ![My Banner](./banner.png)
 
