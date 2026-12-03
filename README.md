@@ -2,13 +2,13 @@
 
 ![My Banner](./banner.png)
 
-![About Me](https://img.shields.io/badge/⭐_A_LITTLE_ABOUT_ME-FFF2B2?style=for-the-badge)
+## ⭐ ABOUT ME
 
-![Coding](https://img.shields.io/badge/⭐_newbie_looking_to_get_better_at_coding!-FFF2B2?style=for-the-badge)
+![Coding](https://img.shields.io/badge/newbie_looking_to_get_better_at_coding!-FFF2B2?style=for-the-badge)
 
-![Cyber Security](https://img.shields.io/badge/⭐_currently_on_a_Cyber_Security_course!-FFF2B2?style=for-the-badge)
+![Cyber Security](https://img.shields.io/badge/currently_on_a_Cyber_Security_course!-FFF2B2?style=for-the-badge)
 
-![Collaboration](https://img.shields.io/badge/⭐_looking_to_collaborate_on_projects_in_order_to_gain_experience!-FFF2B2?style=for-the-badge)
+![Collaboration](https://img.shields.io/badge/looking_to_collaborate_on_projects_to_gain_experience!-FFF2B2?style=for-the-badge)
 
 ## ⭐ PROFILE VISITORS
 
