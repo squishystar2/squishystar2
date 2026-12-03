@@ -6,3 +6,8 @@
 -  currently on a cyber security course! 
 -  looking to collaborate on new projects to gain more experience! 
 
+!Coding
+
+!Cyber Security
+
+!Collaboration
