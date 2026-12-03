@@ -10,9 +10,13 @@
 
 ![Collaboration](https://img.shields.io/badge/looking_to_collaborate_on_projects_to_gain_experience!-FFF2B2?style=for-the-badge)
 
-## ⭐CURRENTLY LEARNING
+## ⭐ CURRENTLY LEARNING
 
 <img src="https://skillicons.dev/icons?i=python,html,css,javascript,vscode,github" />
+
+## ⭐ CONTRIBUTION GRAPH
+
+![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=squishystar2&bg_color=fffdf5&color=daa520&line=daa520&point=daa520&hide_border=true)
 
 ## ⭐ PROFILE VISITORS
 
