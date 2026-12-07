@@ -14,7 +14,7 @@
 
 <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=20&pause=1000&color=649BC7&width=400&lines=HELLO+AND+WELCOME+TO+MY+PAGE!!!!!!" />
 
-<img src="https://media.tenor.com/U8TGxAKNDgkAAAAi/divider.gif" width="60%" />
+
 <div align="center">
 
 
