@@ -1,25 +1,34 @@
 <div align="center">
 
-<img src="https://media.tenor.com/19Wesva5aYYAAAAi/dividers.gif" width="80%" />
-
-</div>
+<img src="https://media.tenor.com/U8TGxAKNDgkAAAAi/divider.gif" width="100%" />
 
 
+
+<div align="center">
+
+
+  
 # 🌐 WELCOME TO MY PROFILE
 
 <div align="center">
 
 <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=20&pause=1000&color=649BC7&width=400&lines=HELLO+AND+WELCOME+TO+MY+PAGE!!!!!!" />
 
-
+<img src="https://media.tenor.com/U8TGxAKNDgkAAAAi/divider.gif" width="60%" />
 <div align="center">
 
-### 👁️ PROFILE VISITORS
 
-![Profile Views](https://hits.sh/github.com/poop.svg?style=for-the-badge&label=PROFILE+VISITORS&color=91BCE0&labelColor=B8BEC7)
+### 👁️ PROFILE VISITORS
+<div align="center">
+
+![Profile Views](https://hits.sh/github.com/squishystar2.svg?style=for-the-badge&label=PROFILE+VISITORS&color=91BCE0&labelColor=B8BEC7)
+
+<img src="https://media.tenor.com/925kh31S70EAAAAm/peeking-wren-weichman.gif" width="30%" />
 
 </div>
----
+
+
+<img src="https://media.tenor.com/U8TGxAKNDgkAAAAi/divider.gif" width="60%" />
 
 ## 🛡️ NAVIGATION
 
@@ -33,7 +42,7 @@
 
 </div>
 
----
+
 
 ## 💿 ABOUT ME
 
@@ -41,21 +50,21 @@
 
 ### ♡ sQuishystar ♡
 
-
+hi! i'm sQuishystar. although im somewhat new to coding, ive always had a huge interest in how things work behind the screen and so i wanted to turn that curiosity into something bigger! im currently studying on a cyber security course with hopes of pursuing a career in this field. there's still a lot of learning to do and so many things to figure out but in the meantime, im enjoying the journey within the tech world! 
 <div align="center">
   
 |  |  |
 |:---|:---|
 | 💻 interests | coding . modding . developing|
 | 📚 status | currently studying cyber security |
-| 🌐 online status | currently online! |
+| 🌐 online status |  online! |
 
 <div align="center">
 
-
+<img src="https://media.tenor.com/U8TGxAKNDgkAAAAi/divider.gif" width="60%" />
 </div>
 
----
+
 
 
 ## 💻 MY SKILLS
@@ -64,7 +73,7 @@
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=20&pause=1000&color=649BC7&width=400&lines=currently+learning:" />
+<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=20&pause=1000&color=649BC7&width=400&lines=CURRENTLY+LEARNING!!!!!!" />
 
 </div>
 
@@ -75,23 +84,23 @@
 </div>
 
 
----
+<img src="https://media.tenor.com/U8TGxAKNDgkAAAAi/divider.gif" width="60%" />
 
 ## 📈 CONTRIBUTION ACTIVITY
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=squishystar2&bg_color=EEF7FF&color=548BB9&line=80B8E4&point=548BB9&area=true&hide_border=true&custom_title=MY%20CONTRIBUTION%20GRAPH" width="100%" />
+![GitHub Contributions](https://ghchart.rshah.org/91BCE0/squishystar2)
 
 </div>
 
----
+<img src="https://media.tenor.com/U8TGxAKNDgkAAAAi/divider.gif" width="60%" />
 
 <div align="center">
 
-### ♡ THANKS FOR VISITING ♡
+<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=20&pause=1000&color=649BC7&width=400&lines=THANKS+FOR+VISITING!!!!!!!!!!!" />
 
-
+<img src="https://media.tenor.com/7VgYXNMb7nAAAAAi/devnightride90.gif" width="80%" />
 
 **sQuishystar © 2026**
 
